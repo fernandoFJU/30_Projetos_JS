@@ -1,0 +1,114 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Verdana', arial, sans-serif;
+}
+.container{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #3c5077;
+}
+.btn{
+    outline: none;
+    padding: 10px;
+    height: 50px;
+    color: #ffffff;
+    background: #649e77;
+    border: 0;
+    width: 200px;
+    font-size: 20px;
+    display: block;
+    border-radius: 5px;
+    cursor: pointer;
+    user-select: none;
+    transition: background .2s;
+    margin: 0 auto;
+    margin-top: 20px;
+    position: relative;
+}
+.btn:hover{
+    background: #48855d;
+}
+.modal-container{
+    background-color: rgba(0, 0, 0, .3);
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    display: none;
+}
+.modal{
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 15px;
+    position: absolute;
+    top: -100%;
+    left: 50%;
+    z-index: 2;
+    transform: translateX(-50%);
+}
+.modal h1{
+    font-size: 25px;
+    padding: 10px 0;
+    border-bottom: 1px solid #ccc;
+}
+.modal p{
+    font-size: 16px;
+    padding: 20px 0 10px;
+}
+.modal .btn{
+    margin-left: 0;
+}
+.modal #close{
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    color: #ccc;
+    cursor: pointer;
+    user-select: none;
+}
+.modal #close:hover{
+    color: #aaa;
+}
+
+@keyframes fadein {
+    0%{
+        opacity: 0;
+    }
+    100%{
+       opacity: 1; 
+    }
+}
+@keyframes fadeout {
+    0%{
+        opacity: 1;
+    }
+    100%{
+       opacity: 0; 
+    }
+}
+
+@keyframes desce {
+    0%{
+        top: -100%;
+    }
+    100%{
+       top: 10%; 
+    }
+}
+@keyframes sobe {
+    0%{
+        top: 10%;
+    }
+    100%{
+       top: -100%; 
+    }
+}

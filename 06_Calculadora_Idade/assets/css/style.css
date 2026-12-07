@@ -1,0 +1,91 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Verdana', arial, sans-serif;
+}
+
+.container{
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #4203a9, #90bafc);
+    padding: 10px;
+}
+
+.box{
+    max-width: 800px;
+    width: 100%;
+    padding: 15px;
+    margin: 100px auto 20px;
+}
+h2{
+    font-size: 40px;
+    color: #ffffff;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+
+.display{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 50%;
+    margin: 0 auto;
+    padding: 5px 15px;
+    background-color: #ffffff;
+    border-radius: 5px;
+}
+#txtData{
+    flex: 1;
+    border: 0;
+    outline: none;
+    font-size: 20px;
+    letter-spacing: .5px;
+    height: 40px;
+    position: relative;
+}
+#txtData::-webkit-calendar-picker-indicator{
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: auto;
+    height: auto;
+    background-position: calc(100% - 10px);
+    background-size: 20px;
+    cursor: pointer;
+}
+
+#btnCalcular{
+    outline: none;
+    padding: 10px;
+    height: 50px;
+    color: #333;
+    background: #ffff76;
+    border: 0;
+    width: 50%;
+    font-size: 20px;
+    display: block;
+    border-radius: 5px;
+    cursor: pointer;
+    user-select: none;
+    transition: background .2s;
+    margin: 0 auto;
+    margin-top: 20px;
+    position: relative;
+}
+#btnCalcular:hover{
+    background: #cfcf57;
+}
+#resultado{
+    color: #ffffff;
+    font-size: 18px;
+    text-align: center;
+    margin-top: 20px;
+}
+#resultado span{
+    font-size: 20px;
+    color: #ffff76;
+}

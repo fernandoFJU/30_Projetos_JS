@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', arial, sans-serif;
+}
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-direction: column;
+    width: 100%;
+    min-height: 100vh;
+    background: #39297b;
+    padding: 100px 0 20px;
+}
+.container h1{
+    color: #fff;
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+form{
+    max-width: 500px;
+    width: 100%;
+    height: 50px;
+    background-color: #434989;
+    display: flex;
+    align-items: center;
+    border-radius: 8px;
+}
+#inputPesquisa{
+    flex: 1;
+    height: 100%;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: #fff;
+    font-size: 18px;
+    padding: 0 20px;
+}
+#inputPesquisa::placeholder{
+    color: rgba(255, 255, 255, 0.345);
+    font-size: 16px
+}
+#btnPesquisar{
+    padding: 0 30px;
+    height: 100%;
+    background-color: #ff3929;
+    border: 0;
+    outline: 0;
+    color: #fff;
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+    cursor: pointer;
+    font-size: 18px;
+}
+#btnMostrarMais{
+    padding: 8px 10px;
+    background-color: #ff3929;
+    border: 0;
+    outline: 0;
+    color: #fff;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 30px auto;
+    display: none;
+    
+}
+#boxResultados{
+    margin: 40px auto 0;
+    max-width: 1200px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-gap: 20px;
+}
+#boxResultados p{
+    font-size: 20px;
+    text-align: center;
+    color: #fff;
+    display: block;
+}
+#boxResultados img{
+    width: 100%;
+    max-height: 230px;
+    object-fit: cover;
+    overflow: hidden;
+}

@@ -1,0 +1,114 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', arial, sans-serif;
+}
+
+.container{
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #153677,#4e805f);
+    padding: 10px;
+}
+
+.todo-app{
+    max-width: 600px;
+    width: 100%;
+    padding: 15px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    margin: 100px auto 20px;
+}
+.todo-app .header{
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #ededed;
+}
+.header h2{
+    font-size: 40px;
+    flex:1;
+    color: #002765;
+}
+.header img{
+    max-width: 40px;
+}
+
+.criar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 20px 15px;
+    background-color: #edeef0;
+    border-radius: 20px;
+    margin-top: 15px;
+}
+.criar #inputTarefa{
+    flex: 1;
+    border: 0;
+    border-bottom: 1px solid #d7d7d7;
+    background-color: inherit;
+    height: 40px;
+    font-size: 18px;
+    outline: none;
+}
+.criar #btnCriar{
+    height: 40px;
+    padding: 0 20px;
+    border: 1px solid #d7d7d7;
+    cursor: pointer;
+    user-select: none;
+    font-size: 18px;
+    background-color: #ff5945;
+    border-radius: 20px;
+    outline: none;
+    color: #ffffff;
+}
+
+.tarefas{
+    width: 100%;
+    padding: 20px 0 0;
+}
+.tarefas #listaTarefas{
+    width: 100%;
+}
+#listaTarefas li{
+    padding: 10px 20px 10px 35px;
+    list-style: none;
+    cursor: pointer;
+    user-select: none;
+    position: relative;
+}
+#listaTarefas li:nth-child(even){
+    background-color: #f3f3f4;
+}
+#listaTarefas li::before{
+    content: '';
+    position: absolute;
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    background-image: url("../images/unchecked.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    top: 10px;
+    left: 8px;
+}
+#listaTarefas li.concluida{
+    color: #555555;
+    text-decoration: line-through;
+}
+#listaTarefas li.concluida::before{
+    background-image: url("../images/checked.png");
+}
+#listaTarefas li span{
+    position: absolute;
+    right: 20px;
+    top: 5px;
+    font-size: 22px;
+}
+#listaTarefas li span:hover{
+    color: #555555;
+}

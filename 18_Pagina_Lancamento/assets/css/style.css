@@ -1,0 +1,113 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', arial, sans-serif;
+}
+.container{
+    background: url("../images/background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 0 8%;
+    width: 100%;
+    min-height: 100vh;
+}
+.logo{
+    width: 120px;
+    padding: 20px 0;
+    cursor: pointer;
+}
+.conteudo{
+    margin-top: 20%;
+}
+.conteudo h3{
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 40px;
+    color: #fff;
+    user-select: none;
+}
+.conteudo h1{
+    font-size: 60px;
+    font-weight: 800;
+    margin-bottom: 20px;
+    color: #fff;
+    line-height:60px;
+    user-select: none;
+}
+.conteudo h1 span{
+    color: #ff3753;
+}
+.btn-saiba{
+    cursor: pointer;
+    user-select: none;
+    border:1px solid #ff3753;
+    color: #fff;
+    font-size: 16px;
+    padding: 15px 30px;
+    border-radius: 35px;
+    outline: none;
+    background-color: transparent;
+    transition: transform .3s;
+    overflow: hidden;
+    position: relative;
+    z-index: 1;
+}
+.btn-saiba::before{
+    content: "";
+    position: absolute;
+    border-radius: inherit;
+    transition: width 0.2s ease-out;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    z-index: -1;
+    background-color: #ff3753;
+}
+.btn-saiba:hover{
+    color: #fff;
+}
+.btn-saiba:hover::before{
+    width: 100%;
+}
+.cronometro{
+    display: flex;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+.cronometro div{
+    flex-basis: 100px;
+}
+.cronometro p{
+    font-size: 80px;
+    color: #fff;
+    font-weight: 800;
+    line-height: 80px;
+}
+.cronometro span{
+    font-size: 30px;
+    line-height: 40px;
+    color: #fff;
+}
+
+.foguete{
+    position: absolute;
+    right: 10%;
+    bottom: 0;
+    width: 250px;
+    user-select: none;
+    animation: sobe 4s ease-in infinite;
+}
+
+@keyframes sobe {
+    from{
+        bottom: 0;
+        opacity: 0;
+    }
+    to{
+        bottom: 100%;
+        opacity: 1;
+    }
+}

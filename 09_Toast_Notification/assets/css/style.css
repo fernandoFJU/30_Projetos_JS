@@ -1,0 +1,109 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', arial, sans-serif;
+}
+body{
+    background-color: #d9d8d9;
+}
+
+.container{
+    width: 80vw;
+    margin: 0 auto;
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.btn{
+    outline: none;
+    padding: 10px;
+    width: 120px;
+    height: 45px;
+    color: #fff;
+    border: 1px solid #fff;
+    font-size: 18px;
+    border-radius: 5px;
+    font-weight: 500;
+    cursor: pointer;
+    user-select: none;
+    gap: 10px;
+}
+#btnSucesso{
+    background-color: #01bf40;
+}
+#btnErro{
+    background-color: #dfcd04;
+}
+#btnInvalido{
+    background-color: #bf3001;
+}
+
+#toastbox{
+    position: absolute;
+    bottom: 30px;
+    right: 30px;
+    display: flex;
+    align-items: flex-end;
+    flex-direction: column;
+    overflow: hidden;
+    padding: 20px;
+}
+
+.toast{
+    width: 350px;
+    height: 50px;
+    font-weight: 500;
+    font-size: 16px;
+    background-color: #ffffff;
+    margin: 15px 0;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    transform: translateX(100%);
+    animation: moveleft .1s linear forwards;
+}
+.toast i{
+    margin: 0 10px;
+    font-size: 25px;
+    color: #01bf40;
+}
+.toast.invalido i{
+    color: #bf3001;
+}
+.toast.erro i{
+    color: #dfcd04;
+}
+
+.toast::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 2px;
+    width: 100%;
+    background-color: #01bf40;
+    animation: barra 5s linear forwards;
+}
+.toast.erro::after{
+    background-color: #dfcd04;
+}
+.toast.invalido::after{
+    background-color: #bf3001;
+}
+
+@keyframes barra{
+    100%{
+        width: 0;
+    }
+}
+@keyframes moveleft{
+    100%{
+        transform: translateX(0);
+    }
+}

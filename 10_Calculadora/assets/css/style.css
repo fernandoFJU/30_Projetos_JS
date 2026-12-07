@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', arial, sans-serif;
+}
+body{
+    background-color: #e3f9ff;
+}
+
+.calculadora{
+    max-width: 380px;
+    margin: 200px auto;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #3a4452;
+    border-radius: 10px;
+}
+.calculadora form input{
+    border: 0;
+    outline: none;
+    width: 60px;
+    height: 60px;
+    border-radius: 10px;
+    box-shadow: -5px -5px 15px rgba(255, 255, 255, .1), 5px 5px 15px rgba(0, 0, 0, .2);
+    background-color: transparent;
+    font-size: 20px;
+    color: #fff;
+    cursor: pointer;
+    margin: 10px;
+    transition: box-shadow .1s linear;
+}
+.calculadora form input.funcoes{
+    color: #33ffd8;
+}
+.calculadora form .display{
+    display: flex;
+    justify-content: flex-end;
+}
+.calculadora form .display input{
+    text-align: right;
+    cursor: auto;
+    flex: 1;
+    font-size: 40px;
+    box-shadow: none !important;
+    background-color: #505c6c;
+    padding: 0 10px;
+}
+form input.igual{
+    width: 145px;
+}
+.calculadora form input:hover{
+    box-shadow: -5px -5px 15px rgba(255, 255, 255, .1), 5px 5px 15px rgba(0, 0, 0, .2), inset 0px 0px 10px 2px rgba(0,0,0,0.4);
+}

@@ -1,0 +1,104 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', Arial, serif;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #333;
+}
+
+.card{
+    width: 90%;
+    max-width: 480px;
+    background: linear-gradient(135deg, #00feba, #5b548a);
+    color: #fff;
+    margin: 100px auto 0;
+    border-radius: 20px;
+    padding: 40px 35px;
+    text-align: center;
+}
+.pesquisa{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+.pesquisa input{
+    border: 0;
+    outline: none;
+    background-color: #ebfffcb5;
+    color: #555555;
+    padding: 10px 10px;
+    height: 60px;
+    border-radius: 30px;
+    flex: 1;
+    margin-right: 16px;
+    font-size: 18px;
+    transition: background-color .25s;
+}
+.pesquisa button{
+    border: 0;
+    outline: none;
+    background-color: #ebfffcb5;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    cursor: pointer;
+    transition: background-color .25s;
+}
+.pesquisa button:hover, .pesquisa button:active, .pesquisa input:hover, .pesquisa input:active{
+    background-color: #ebfffc;
+}
+.pesquisa button img{
+    width: 20px;
+}
+
+.clima-icone{
+    width: 170px;
+    margin-top: 30px;
+}
+#temperatura{
+    font-size: 80px;
+    font-weight: 600;
+}
+#cidade{
+    font-size: 40px;
+    margin-bottom: 3rem;
+    font-weight: normal;
+    margin-bottom: 50px;
+}
+
+.detalhes{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+.detalhes:last-child{
+    margin-bottom: 0;
+}
+
+.col{
+    display: flex;
+    align-items: center;
+    text-align: left;
+}
+.col img{
+    width: 40px;
+    margin-right: 10px;
+}
+.vento, .umidade{
+    font-size: 28px;
+    margin-top: -6px;
+}
+
+.hidden{
+    display: none;
+}
+#erro{
+    width: 100%;
+    font-size: 18px;
+    margin: 40px 0 0;
+}

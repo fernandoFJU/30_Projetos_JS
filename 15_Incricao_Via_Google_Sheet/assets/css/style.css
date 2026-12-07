@@ -1,0 +1,90 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', arial, sans-serif;
+}
+body{
+    background-color: #191919;
+}
+.header{
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(45deg, rgba(34, 32, 32, 0.897), rgba(0,0,0,.3)), url("../images/background.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 10px 10%;
+}
+.conteudo{
+    margin-top: 30%;
+}
+.conteudo h3{
+    font-size: 30px;
+    color: #ffffff;
+    line-height: 20px;
+}
+.conteudo h1{
+    font-size: 60px;
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+.conteudo h1 span{
+    color: #ee930a;
+}
+.conteudo p{
+    font-size: 20px;
+    color: #ffffff;
+}
+.conteudo form{
+    max-width: 600px;
+    margin-top: 20px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 20px;
+}
+.conteudo form .input-group{
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+    flex: 1;
+}
+.conteudo .input-group label{
+    color: #fff;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+.conteudo .input-group input{
+    border: 1px solid #ee930a;
+    border-radius: 5px;
+    padding: 10px;
+    background-color: transparent;
+    color: #ee930a;
+    outline: none;
+    width: 100%;
+}
+::placeholder{
+    color: #fff;
+}
+.conteudo form button{
+    border: 1px solid #ee930a;
+    border-radius: 5px;
+    padding: 10px;
+    background-color: transparent;
+    color: #ee930a;
+    outline: none;
+    align-self: flex-end;
+    cursor: pointer;
+}
+.conteudo form button:hover{
+    background-color: #ee930a;
+    color: #fff;
+}
+#txtObrigado{
+    margin-top: 20px;
+}
+#txtObrigado span{
+    color: #ee930a;
+}

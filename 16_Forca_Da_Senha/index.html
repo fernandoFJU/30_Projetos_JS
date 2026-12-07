@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Força da Senha</title>        
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+        <link rel="stylesheet" href="assets/css/style.css">
+    </head>
+    <body>
+        <div class="container">
+            <h3>Digite uma senha</h3>
+            <input type="password" id="senha">
+            <div class="box-forca">
+                <div class="box-barra"><span id="barra"></span></div>
+                <p id="mensagem">Aguardando</p>
+            </div>
+            <div class="box-criterios">
+                <p data-requisito="tamanho"><i class="fa fa-circle-o" aria-hidden="true"></i> Pelo menos 8 caracteres</p>
+                <p data-requisito="maiuscula"><i class="fa fa-circle-o" aria-hidden="true"></i> Letra Maiúscula</p>
+                <p data-requisito="minuscula"><i class="fa fa-circle-o" aria-hidden="true"></i> Letra Minúscula</p>
+                <p data-requisito="numero"><i class="fa fa-circle-o" aria-hidden="true"></i> Possui Numero</p>
+                <p data-requisito="simbolo"><i class="fa fa-circle-o" aria-hidden="true"></i> Possui Símbolo</p>
+            </div>
+        </div>
+        <script src="assets/js/script.js"></script>
+    </body>
+</html>

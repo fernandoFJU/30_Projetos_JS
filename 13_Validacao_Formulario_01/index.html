@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Validando Formulário</title>        
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+        <link rel="stylesheet" href="assets/css/style.css">
+    </head>
+    <body>
+        <div class="container">
+            <form action="">
+                <i class="fa fa-paper-plane" aria-hidden="true"></i>
+
+                <div class="input-group">
+                    <label for="nome">Nome Completo</label>
+                    <input type="text" id="nome" placeholder="Nome completo" onkeyup="validaNome()">
+                    <span id="erroNome"></span>
+                </div>
+
+                <div class="input-group">
+                    <label for="telefone">Telefone</label>
+                    <input type="tel" id="telefone" placeholder="(99) 99999-9999" onkeyup="validaTelefone()">
+                    <span id="erroTelefone"></span>
+                </div>
+
+                <div class="input-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="seuemail@email.com" onkeyup="validaEmail()">
+                    <span id="erroEmail"></span>
+                </div>
+
+                <div class="input-group">
+                    <label for="mensagem">Mensagem</label>
+                    <textarea name="mensagem" id="mensagem" rows="5" placeholder="Sua mensagem" onkeyup="validaMensagem()"></textarea>
+                    <span id="erroMensagem"></span>
+                </div>
+
+
+                <div class="box-buttons">
+                    <button type="submit" onclick="validaFormulario(event)">Enviar</button>
+                    <button type="reset">Limpar</button>
+                </div>
+                <span id="erroEnvio"></span>
+            </form>
+        </div>
+        <script src="assets/js/script.js"></script>
+    </body>
+</html>

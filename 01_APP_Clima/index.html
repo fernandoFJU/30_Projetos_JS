@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>App Clima</title>
+        <link rel="stylesheet" href="assets/css/style.css">
+    </head>
+    <body>
+        <div class="card">
+            <div class="pesquisa">
+                <input type="text" name="nomeCidade" id="nomeCidade" spellcheck="false" placeholder="Nome da cidade">
+                <button id="btnBuscar"><img src="assets/images/search.png" alt="Pesquisar"></button>
+            </div>
+            <div class="hidden" id="erro">
+                <p>Digite o nome de uma cidade existente!</p>
+            </div>
+            <div class="clima hidden" id="clima">
+                <img src="assets/images/rain.png" alt="Icone" class="clima-icone" id="climaIcone">
+                <h1 class="temperatura" id="temperatura"></h1>
+                <h2 class="cidade" id="cidade"></h2>
+                <div class="detalhes">
+                    <div class="col" id="minMax">Min: 10º / Máx: 32º</div>
+                    <div class="col" id="sensacao">Sensação térmica: 30º</div>
+                </div>
+                <div class="detalhes">
+                    <div class="col">
+                        <img src="assets/images/humidity.png" alt="Umidade relativa do ar">
+                        <div>
+                            <p class="umidade" id="umidade"></p>
+                            <p>Umidade</p>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <img src="assets/images/wind.png" alt="Velocidade do vento">
+                        <div>
+                            <p class="vento" id="vento"></p>
+                            <p>Velocidade do vento</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script src="assets/js/script.js"></script>
+    </body>
+</html>

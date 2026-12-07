@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Password Generator</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+        <link rel="stylesheet" href="assets/css/style.css">
+    </head>
+    <body>
+        <div class="container">
+            <div class="box">
+                <h2>Gerar uma <span>Senha Aleatória</span></h2>
+                
+                <!-- <div class="placar hidden">
+                    <h3 id="txtPlacar"></h3>
+                </div> -->
+                <div class="display">
+                    <input type="text" name="senha" id="txtSenha" placeholder="Senha" readonly>
+                    <i class="fa fa-clone" aria-hidden="true" id="iconCopiarSenha"></i>
+                </div>
+                <button id="btnGerar"><i class="fa fa-lock" aria-hidden="true"></i> Gerar Senha</button>
+                <p id="alerta">
+                </p>
+            </div>
+        </div>
+
+        <script src="assets/js/script.js"></script>
+    </body>
+</html>

@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&family=Roboto:wght@100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Playfair', arial, sans-serif;
+}
+body{
+    background-color: #506cf9;
+}
+
+.box-citacao{
+    width: 700px;
+    background-color: #fff;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 10px 20px 0 rgba(0, 0, 0, 0.15);
+    padding: 40px;
+}
+h2{
+    font-size: 40px;
+    font-weight: 900;
+    margin-bottom: 30px;
+    text-align: center;
+    color: #333;
+    position: relative;
+}
+h2::after{
+    content: '';
+    width: 75px;
+    height: 3px;
+    border-radius: 3px;
+    background: rgb(23 124 229);
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.box-citacao blockquote{
+    font-size: 26px;
+    min-height: 110px;
+}
+.box-citacao blockquote::before, .box-citacao blockquote::after{
+    content: '"';
+}
+.box-citacao span{
+    display: block;
+    margin-top: 10px;
+    float: right;
+    position: relative;
+}
+.box-citacao span::before{
+    content: '';
+    width: 20px;
+    height: 3px;
+    border-radius: 3px;
+    background: rgb(23 124 229);
+    position: absolute;
+    top: 50%;
+    left: -30px;
+}
+.box-citacao div{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-top: 50px;
+}
+
+.box-citacao button{
+    outline: none;
+    padding: 10px;
+    height: 50px;
+    width: 150px;
+    color: rgb(23 124 229);
+    background: rgb(255 255 255);
+    border: 1px solid rgb(23 124 229);
+    font-size: 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    user-select: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    transition: background .2s;
+    margin: 5px;
+}
+.box-citacao button:hover{
+    background: rgb(12, 97, 188);
+    color: #fff;
+}

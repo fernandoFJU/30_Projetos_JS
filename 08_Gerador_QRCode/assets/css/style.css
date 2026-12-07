@@ -1,0 +1,84 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', arial, sans-serif;
+}
+body{
+    background-color: #1d1d1d;
+}
+
+.container{
+    width: 450px;
+    background-color: #fff;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 10px;
+    padding: 40px;
+}
+h4{
+    font-size: 20px;
+    margin-bottom: 20px;
+    text-align: left;
+    color: #333;
+    position: relative;
+}
+h4::after{
+    content: '';
+    width: 45px;
+    height: 3px;
+    border-radius: 3px;
+    background: rgb(23 124 229);
+    position: absolute;
+    bottom: -15px;
+    left: 0;
+}
+#texto{
+    border: 0;
+    width: 100%;
+    border: 1px solid #949494;
+    border-radius: 5px;
+    height: 40px;
+    margin: 20px 0;
+    font-size: 16px;
+    padding: 0 15px;
+    outline: none;
+}
+
+
+#btnGerar{
+    outline: none;
+    padding: 10px;
+    height: 40px;
+    width: 100%;
+    color: #fff;
+    background: rgb(23 124 229);
+    border: 1px solid #fff;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    user-select: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    transition: background .2s;
+}
+#btnGerar:hover{
+    background: rgb(12, 97, 188);
+    color: #fff;
+}
+
+#erro{
+    font-size: 16px;
+    color: #ee4848;
+    margin-top: 10px;
+}
+
+#imagemQR{
+    max-width: 100%;
+    display: none;
+    margin: 15px auto;
+}

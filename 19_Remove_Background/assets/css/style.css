@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', arial, sans-serif;
+}
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 8%;
+    width: 100%;
+    min-height: 100vh;
+    background: #fbf3ff;
+}
+.img-box{
+    width: 60%;
+    margin: auto;
+    line-height: 0;
+    background-image: url("../images/background.png");
+    overflow: hidden;
+    position: relative;
+}
+.img-sobreposta{
+    position: absolute;
+    left: 0;
+    top: 0;
+    overflow: hidden;
+    width: 20px;
+}
+
+span{
+    width: 1px;
+    height: 100%;
+    cursor: ew-resize;
+    background-color: #fff;
+    position: absolute;
+    left: 20px;
+    top: 0;
+}
+span .seta{
+    width: 40px;
+    position: absolute;
+    top: 50%;
+    margin-left: -20px;
+    margin-top: -20px;
+}

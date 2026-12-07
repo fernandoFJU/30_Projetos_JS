@@ -1,0 +1,109 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', arial, sans-serif;
+}
+
+.container{
+    width: 100%;
+    min-height: 100vh;
+    background: #484c4a;
+    padding: 10px;
+}
+
+.app{
+    max-width: 600px;
+    width: 100%;
+    padding: 15px;
+    border-radius: 10px;
+    margin: 50px auto 20px;
+}
+.app .header{
+    padding: 10px 0;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    border-bottom: 3px solid #ededed;
+}
+.header h2{
+    font-size: 40px;
+    color: #ffffff;
+}
+.header img{
+    max-width: 60px;
+}
+
+.criar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+.criar #pesquisa{
+    border: 0;
+    border-bottom: 1px solid #d7d7d7;
+    background-color: inherit;
+    height: 40px;
+    width: 300px;
+    color: #ffffff;
+    font-size: 18px;
+    outline: none;
+}
+.criar #btnCriar{
+    height: 40px;
+    width: 250px;
+    padding: 0 20px;
+    border: 1px solid #d7d7d7;
+    cursor: pointer;
+    user-select: none;
+    font-size: 18px;
+    background-color: #865de8;
+    border-radius: 5px;
+    outline: none;
+    color: #ffffff;
+}
+
+#notas{
+    width: 100%;
+    margin-top: 20px;
+    max-height: 600px;
+    overflow: auto;
+}
+#notas::-webkit-scrollbar {
+    width: 5px;
+}
+#notas::-webkit-scrollbar-track {
+  background: #484c4a;
+}
+
+#notas::-webkit-scrollbar-thumb {
+  background-color: #d7d7d7;
+  border-radius: 20px;
+}
+#notas .nota{
+    padding: 10px;
+    background-color: #ffffff;
+    min-height: 100px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    position: relative;
+}
+#notas .nota:last-child{
+    margin-bottom: 0;
+}
+.nota textarea{
+    width: 95%;
+    height: 100px;
+    border: 0;
+    outline: none;
+    resize: none;
+    font-size: 18px;
+}
+.nota img{
+    width: 25px;
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    cursor: pointer;
+}

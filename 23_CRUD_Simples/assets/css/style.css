@@ -1,0 +1,245 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto", Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgba(0, 0, 0, 0.1);
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+button{
+    cursor: pointer;
+}
+
+.container{
+    width: 90%;
+    height: 80%;
+    max-width: 1280px;
+    background: linear-gradient(135deg, #ffffff, #eeeeee);
+    border-radius: 10px;
+    padding: 30px 30px;
+    text-align: center;
+    box-shadow: 2px 4px 8px 5px rgba(173, 173, 173, 0.1);
+}
+.header {
+    min-height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: auto 12px;
+}
+.header span {
+    font-weight: bold;
+    font-size: 25px;
+    word-break: break-all;
+}
+.header #btnIncluir{
+    font-size: 16px;
+    padding: 10px 15px;
+    border-radius: 5px;
+    border: none;
+    color: white;
+    background-color: rgb(57, 57, 226);
+    transition: background-color .4s;
+}
+.header #btnIncluir:hover{
+    background-color: rgb(38, 38, 197);
+}
+.box-tabela {
+    width: auto; 
+    height: inherit; 
+    overflow: auto;
+}
+.box-tabela::-webkit-scrollbar {
+    width: 12px;
+    background-color: whitesmoke; 
+}
+
+.box-tabela::-webkit-scrollbar-thumb {
+    border-radius: 10px;
+    background-color: darkgray; 
+}
+.box-tabela table {
+    width: 100%;
+    border-spacing: 10px;
+    word-break: break-all;
+    border-collapse: collapse;
+}
+
+.box-tabela table tr {
+    border-bottom: 1px solid rgb(238, 235, 235)!important;
+}
+
+.box-tabela table tbody tr td {
+    padding: 10px 15px;
+    max-width: 50px;
+    text-align: start;
+    font-weight: 400;
+}
+
+.box-tabela table thead tr th {
+    padding: 15px;
+    font-size: 18px;
+    text-align: start;
+}
+
+.box-tabela table thead tr th.acao {
+    width: 100px!important;
+    text-align: center;
+}
+
+.box-tabela table tbody tr td.acao {
+    text-align: center;
+}
+td button {
+    border: none;
+    outline: none;
+    background: transparent;
+}
+
+td button i {
+    font-size: 25px !important;
+    display: block;
+    text-align: center;
+}
+td button i.fa-pencil-square-o{
+    color: #efaa07;
+}
+td button i.fa-trash-o{
+    color: #ef1a07;
+}
+td button i.fa-trash-o:hover {
+    color: #bb1000;
+}
+td button i.fa-pencil-square-o:hover{
+    color: #c78b00;
+}
+
+/* MODAL */
+.modal-container {
+    width: 100vw;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: none;
+    z-index: 999;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+    background-color: white;
+    border-radius: 10px;
+    width: 50%;
+    max-width: 600px;
+    position: relative;
+}
+.modal form{
+    width: 100%;
+}
+.modal label {
+    font-size: 14px;
+    display: block;
+    text-align: left;
+    color: #7d7d7d;
+}
+
+.modal input {
+    width: 100%;
+    outline: none;
+    padding: 5px 0px; 
+    width: 100%;
+    margin-bottom: 20px;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    border-bottom: 1px solid #afaeae;
+    font-size: 16px;
+}
+
+.modal button {
+    width: 100%;
+    margin: 10px auto;
+    outline: none;
+    border-radius: 20px; 
+    padding: 10px;
+    font-size: 16px; 
+    width: 100%;
+    border: none;
+    background-color: rgb(57, 57, 226);
+    color: white;
+    transition: background-color .4s;
+}
+.modal button:hover{
+    background-color: rgb(38, 38, 197);
+}
+#close{
+    position: absolute;
+    right: 15px;
+    top: 15px;
+    cursor: pointer;
+    color: #a9a9a9;
+}
+#close:hover{
+    color: #878686;
+}
+
+.active {
+    display: flex;
+}
+
+.active .modal {
+    animation: modal .4s;
+}
+
+@keyframes modal {
+    from {
+        opacity: 0;
+        transform: translate3d(0, -60px, 0);
+    }
+    to {
+        opacity: 1;
+        transform: translate3d(0, 0, 0);
+    }
+}
+
+@media (max-width: 700px) {
+    .header span {
+        font-size: 15px;
+    }
+
+    #btnIncluir {
+        padding: 5px;
+        font-size: 10px;
+    }
+    .box-tabela table thead tr th, .box-tabela table tbody tr td {
+        font-size: 14px;
+    }
+    thead tr th.acao {
+        width: auto!important;
+    }
+
+    td button i {
+        font-size: 20px!important;
+    }
+
+    .modal {
+        width: 90%!important;
+    }
+
+    .modal label {
+        font-size: 12px!important;
+    }
+}

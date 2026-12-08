@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>CRUD Simples com JS</title>
+        <link rel="stylesheet" href="assets/css/style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    </head>
+    <body>
+        <div class="container">
+            <div class="header">
+                <span>Cadastro de Funcionários</span>
+                <button id="btnIncluir" onclick="abrirModal()"><i class="fa fa-plus" aria-hidden="true"></i> Novo Funcionário</button>
+            </div>
+
+            <div class="box-tabela">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Nome</th>
+                            <th>Função</th>
+                            <th>Salário</th>
+                            <th class="acao">Editar</th>
+                            <th class="acao">Exluir</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="modal-container">
+                <div class="modal">
+                    <i class="fa fa-times" aria-hidden="true" id="close"></i>
+                    <form action="">
+                        <label for="inputNome">Nome</label>
+                        <input type="text" required="required" id="inputNome">
+                        
+                        <label for="inputFuncao">Função</label>
+                        <input type="text" required="required" id="inputFuncao">
+                        
+                        <label for="inputSalario">Salário</label>
+                        <input type="text" required="required" id="inputSalario">
+
+                        <button id="btnCadastrar">Cadastrar</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <script src="assets/js/script.js"></script>
+    </body>
+</html>

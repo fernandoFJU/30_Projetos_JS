@@ -1,0 +1,252 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', arial, sans-serif;
+}
+:root{
+    --cor-primaria: #7a80e9;
+    --cor-secundaria: #6369da;
+    --cor-body: #eeeeee;
+    --branco: #ffffff;
+    --preto: #000000;
+    --cor-hover-botao: #bababa;
+    --cinza-claro: #cccccc;
+    --cinza-medio: #dddddd;
+    --cinza-escuro: #333333;
+}
+.dark-mode{
+    --cor-primaria: #7a80e9;
+    --cor-secundaria: #6369da;
+    --cor-body: #1f1f1f;
+    --branco: #000000;
+    --preto: #ffffff;
+    --cor-hover-botao: #888787;
+    --cinza-claro: #333333;
+    --cinza-medio: #444444;
+    --cinza-escuro: #cbcbcb;
+
+}
+body{
+    width: 100vw;
+    height: 100vh;
+    background: var(--cor-body);
+    padding: 10px;
+    padding: 40px;
+}
+header{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+header h1{
+    font-size: 35px;
+    position: relative;
+    color: var(--preto);
+}
+header h1::before{
+    content: "";
+    position: absolute;
+    width: 35%;
+    height: 3px;
+    border-radius: 20px;
+    background-color: var(--cor-primaria);
+    bottom: -3px;
+    left: 0;
+}
+header div button, #modalNota button{
+    border: 0;
+    outline: none;
+    cursor: pointer;
+}
+header div #btnAdicionarNota{
+    padding: 10px 20px;
+    background-color: var(--cor-primaria);
+    border-radius: 5px;
+    color: var(--branco);
+    font-size: 17px;
+    transition: background-color .4s;
+}
+header div #btnAdicionarNota:hover{
+    background-color: var(--cor-secundaria);
+}
+header div #btnMudarTema{
+    padding: 8px 20px;
+    background-color: transparent;
+    border-radius: 5px;
+    color: var(--preto);
+    font-size: 22px;
+    transition: .2s;
+}
+header div #btnMudarTema:hover{
+    color: var(--branco);
+    background-color: var(--cor-hover-botao);
+}
+
+.grid-notas{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: auto;
+    gap: 20px;
+}
+.nota{
+    width: 100%;
+    height: 400px;
+    padding: 20px;
+    background-color: var(--branco);
+    border-radius: 20px;
+    transition: .4s;
+}
+.nota:hover{
+    transform: scale(1.020);
+    box-shadow: 2px 4px 8px 5px rgba(173, 173, 173, 0.1);
+}
+.nota-vazia{
+    width: 100%;
+    height: 180px;
+}
+.nota .nota-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--cinza-medio);
+}
+.nota-header .titulo-nota{
+    font-size: 20px;
+    color: var(--preto);
+}
+.nota-header div{
+    display: flex;
+}
+.nota-header button{
+    outline: none;
+    border: none;
+    cursor: pointer;
+    margin-left: 5px;
+    background-color: transparent;
+    font-size: 15px;
+    color: var(--cinza-escuro);
+    height: 30px;
+    width: 30px;
+    background-color: var(--cinza-medio);
+    border-radius: 50%;
+}
+.nota-header button:hover{
+    background-color: var(--cor-hover-botao);
+}
+.nota .nota-conteudo{
+    margin-top: 15px;
+    font-size: 16px;
+    color: var(--preto);
+}
+.nota #btnComecar{
+    padding: 10px 20px;
+    background-color: var(--cor-primaria);
+    border-radius: 5px;
+    color: var(--branco);
+    font-size: 17px;
+    transition: background-color .4s;
+    border: none;
+    outline: none;
+    margin-top: 15px;
+    cursor: pointer;
+}
+.nota #btnComecar:hover{
+    background-color: var(--cor-secundaria);
+}
+
+#modalNota{
+    background-color: var(--branco);
+    width: 100%;
+    max-width: 500px;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 20px;
+    padding: 20px;
+    border: none;
+}
+#modalNota .modal-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+}
+.modal-header .modal-titulo{
+    color: var(--preto);
+}
+.modal-header .btn-fechar{
+    outline: none;
+    border: none;
+    background-color: transparent;
+    font-size: 17px;
+    color: var(--cinza-claro);
+}
+.modal-header .btn-fechar:hover{
+    color: var(--cor-hover-botao);
+}
+.modal-conteudo form{
+    width: 100%;
+    display: block;
+}
+.modal-conteudo .form-group{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 15px;
+}
+.form-group label{
+    font-size: 14px;
+    color: var(--cinza-escuro);
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+.form-group input, .form-group textarea{
+    font-size: 16px;
+    color: var(--cinza-escuro);
+    border: 1px solid var(--cinza-claro);
+    padding: 8px;
+    width: 100%;
+    border-radius: 8px;
+    outline: none;
+    background-color: rgba(122, 128, 233, 0.107);
+}
+.form-group input:focus, .form-group textarea:focus{
+    border-color: var(--cor-primaria);
+}
+.modal-conteudo .modal-acoes{
+    margin-top: 25px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+.modal-acoes .btn-salvar{
+    padding: 10px 20px;
+    background-color: var(--cor-primaria);
+    border-radius: 5px;
+    color: var(--branco);
+    font-size: 17px;
+    transition: background-color .4s;
+}
+.modal-acoes .btn-salvar:hover{
+    background-color: var(--cor-secundaria);
+}
+.modal-acoes .btn-cancelar{
+    padding: 10px 20px;
+    background-color: rgba(122, 128, 233, 0.107);
+    border-radius: 5px;
+    color: var(--cinza-escuro);
+    font-size: 17px;
+    transition: background-color .4s;
+}
+.modal-acoes .btn-cancelar:hover{
+    background-color: rgba(122, 128, 233, 0.2);
+}
+
+.overlay{
+    filter: blur(3px);
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Gerador de notas Avançado</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+        <link rel="stylesheet" href="assets/css/style.css">
+    </head>
+    <body>
+        <header>
+            <h1>Gerador de Notas</h1>
+            <div>
+                <button id="btnAdicionarNota" onclick="abrirModalNota()"><i class="fa fa-plus" aria-hidden="true"></i> Add Nota</button>
+                <button id="btnMudarTema"><i class="fa fa-moon-o" aria-hidden="true"></i></button>
+            </div>
+        </header>
+
+        <main id="containerNotas" class="grid-notas">
+            
+        </main>
+
+        <dialog id="modalNota">
+            <div class="modal-conteudo">
+                <div class="modal-header">
+                    <h2 class="modal-titulo" id="modalTitulo"></h2>
+                    <button class="btn-fechar" onclick="fecharModalNota()"><i class="fa fa-times" aria-hidden="true"></i></button>
+                </div>
+
+                <form action="" id="formNota">
+                    <div class="form-group">
+                        <label for="inputNota" class="form-label">Título</label>
+                        <input type="text" id="inputNota" class="form-input" required="required" placeholder="Dê um título à Nota...">
+                    </div>
+                    <div class="form-group">
+                        <label for="inputConteudoNota" class="form-label">Conteúdo</label>
+                        <textarea name="" id="inputConteudoNota" required="required" class="form-textarea" placeholder="Digite o conteúdo..." rows="5"></textarea>
+                    </div>
+
+                    <div class="modal-acoes">
+                        <button class="btn-cancelar" type="button" onclick="fecharModalNota()">Cancelar</button>
+                        <button class="btn-salvar" type="submit">Salvar</button>
+                    </div>
+                </form>
+            </div>
+        </dialog>
+
+        <script src="assets/js/script.js"></script>
+    </body>
+</html>
